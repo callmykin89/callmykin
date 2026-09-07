@@ -4,6 +4,9 @@ import { useEffect, useMemo, useState } from "react";
 import { Copy, ExternalLink } from "lucide-react";
 
 const APP_SCHEME = "call-my-kin";
+const APP_STORE_URL = "https://apps.apple.com/app/id6779147960";
+const GOOGLE_PLAY_URL =
+  "https://play.google.com/store/apps/details?id=com.callmykin";
 
 type InviteLandingClientProps = {
   token: string;
@@ -102,6 +105,54 @@ export function InviteLandingClient({ token }: InviteLandingClientProps) {
             If you do not have the app yet, download it first, then come back to
             this invite link.
           </p>
+          <div className="mt-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href={APP_STORE_URL}
+              className="inline-flex h-[54px] w-full items-center justify-center gap-3 rounded-[14px] bg-white px-5 text-left text-[#342015] shadow-[0_1px_0_rgba(58,2,2,0.05),0_5px_14px_rgba(58,2,2,0.05)] transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_2px_0_rgba(58,2,2,0.06),0_10px_22px_rgba(58,2,2,0.08)] active:translate-y-0 sm:w-[200px]"
+              aria-label="Download Call My Kin on the App Store"
+            >
+              <svg
+                className="h-7 w-6 shrink-0 fill-current"
+                viewBox="0 0 20 24"
+                aria-hidden="true"
+              >
+                <path d="M16.52 12.7c-.03-3.17 2.59-4.7 2.71-4.77-1.48-2.16-3.78-2.45-4.59-2.48-1.95-.2-3.82 1.16-4.81 1.16-.99 0-2.52-1.13-4.15-1.1-2.13.03-4.1 1.24-5.2 3.13-2.22 3.85-.57 9.55 1.59 12.67 1.06 1.53 2.32 3.24 3.98 3.18 1.6-.06 2.2-1.03 4.13-1.03 1.92 0 2.47 1.03 4.15.99 1.72-.03 2.81-1.55 3.86-3.09 1.22-1.77 1.72-3.49 1.75-3.58-.04-.01-3.38-1.29-3.42-5.08z" />
+                <path d="M13.33 3.56C14.19 2.52 14.77 1.1 14.6-.35c-1.24.05-2.74.83-3.63 1.87-.8.92-1.5 2.39-1.31 3.8 1.38.11 2.79-.7 3.67-1.76z" />
+              </svg>
+              <span className="leading-tight">
+                <span className="block text-[11px] font-medium text-text-3">
+                  Download on the
+                </span>
+                <span className="block text-[18px] font-semibold tracking-[-0.025em]">
+                  App Store
+                </span>
+              </span>
+            </a>
+            <a
+              href={GOOGLE_PLAY_URL}
+              className="inline-flex h-[54px] w-full items-center justify-center gap-3 rounded-[14px] bg-white px-5 text-left text-[#342015] shadow-[0_1px_0_rgba(58,2,2,0.05),0_5px_14px_rgba(58,2,2,0.05)] transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_2px_0_rgba(58,2,2,0.06),0_10px_22px_rgba(58,2,2,0.08)] active:translate-y-0 sm:w-[200px]"
+              aria-label="Download Call My Kin on Google Play"
+            >
+              <svg
+                className="h-7 w-6 shrink-0"
+                viewBox="0 0 20 22"
+                aria-hidden="true"
+              >
+                <path d="M1.22.42C.86.8.64 1.39.64 2.14v17.72c0 .75.22 1.34.58 1.72l.09.08 9.93-9.93v-.23L1.31.34l-.09.08z" fill="#4FC3F7" />
+                <path d="M14.56 14.06l-3.32-3.32v-.24l3.32-3.32.07.04 3.93 2.23c1.12.64 1.12 1.68 0 2.32l-3.93 2.23-.07.06z" fill="#FFCA28" />
+                <path d="M14.63 14l-3.39-3.39-9.99 9.99c.37.39.97.44 1.65.05L14.63 14" fill="#F44336" />
+                <path d="M14.63 7.61L2.9.97C2.22.58 1.62.63 1.25 1.02l9.99 9.99 3.39-3.4z" fill="#4CAF50" />
+              </svg>
+              <span className="leading-tight">
+                <span className="block text-[11px] font-medium text-text-3">
+                  Get it on
+                </span>
+                <span className="block text-[18px] font-semibold tracking-[-0.025em]">
+                  Google Play
+                </span>
+              </span>
+            </a>
+          </div>
           <p className="mt-2 max-w-xl text-sm leading-6 text-text-3">
             Android testers must join the test with their approved Google
             account before installing.

@@ -49,14 +49,14 @@ export const landingMarkup = String.raw`
           <span>Teochew</span>
         </div>
         <div class="hero__actions">
-          <a href="#download" class="btn btn--store btn--apple" aria-label="Download on the App Store">
+          <a href="https://apps.apple.com/app/id6779147960" class="btn btn--store btn--apple" aria-label="Download on the App Store">
             <svg width="18" height="22" viewBox="0 0 20 24" fill="currentColor" aria-hidden="true">
               <path d="M16.52 12.7c-.03-3.17 2.59-4.7 2.71-4.77-1.48-2.16-3.78-2.45-4.59-2.48-1.95-.2-3.82 1.16-4.81 1.16-.99 0-2.52-1.13-4.15-1.1-2.13.03-4.1 1.24-5.2 3.13-2.22 3.85-.57 9.55 1.59 12.67 1.06 1.53 2.32 3.24 3.98 3.18 1.6-.06 2.2-1.03 4.13-1.03 1.92 0 2.47 1.03 4.15.99 1.72-.03 2.81-1.55 3.86-3.09 1.22-1.77 1.72-3.49 1.75-3.58-.04-.01-3.38-1.29-3.42-5.08z"/>
               <path d="M13.33 3.56C14.19 2.52 14.77 1.1 14.6-.35c-1.24.05-2.74.83-3.63 1.87-.8.92-1.5 2.39-1.31 3.8 1.38.11 2.79-.7 3.67-1.76z"/>
             </svg>
             <span><small>Download on the</small>App Store</span>
           </a>
-          <a href="#download" class="btn btn--store btn--google" aria-label="Get it on Google Play">
+          <a href="https://play.google.com/store/apps/details?id=com.callmykin" class="btn btn--store btn--google" aria-label="Get it on Google Play">
             <svg width="18" height="20" viewBox="0 0 20 22" aria-hidden="true">
               <path d="M1.22.42C.86.8.64 1.39.64 2.14v17.72c0 .75.22 1.34.58 1.72l.09.08 9.93-9.93v-.23L1.31.34l-.09.08z" fill="#4FC3F7"/>
               <path d="M14.56 14.06l-3.32-3.32v-.24l3.32-3.32.07.04 3.93 2.23c1.12.64 1.12 1.68 0 2.32l-3.93 2.23-.07.06z" fill="#FFCA28"/>
@@ -464,14 +464,14 @@ export const landingMarkup = String.raw`
         <h2>Ready to Call Your Kin<br>with <em>Confidence?</em></h2>
         <p class="cta-download__sub">Free Download. Works on iOS and Android.</p>
         <div class="cta-download__badges">
-          <a href="#" class="btn btn--store btn--store-light btn--apple" aria-label="Download on the App Store">
+          <a href="https://apps.apple.com/app/id6779147960" class="btn btn--store btn--store-light btn--apple" aria-label="Download on the App Store">
             <svg width="18" height="22" viewBox="0 0 20 24" fill="currentColor" aria-hidden="true">
               <path d="M16.52 12.7c-.03-3.17 2.59-4.7 2.71-4.77-1.48-2.16-3.78-2.45-4.59-2.48-1.95-.2-3.82 1.16-4.81 1.16-.99 0-2.52-1.13-4.15-1.1-2.13.03-4.1 1.24-5.2 3.13-2.22 3.85-.57 9.55 1.59 12.67 1.06 1.53 2.32 3.24 3.98 3.18 1.6-.06 2.2-1.03 4.13-1.03 1.92 0 2.47 1.03 4.15.99 1.72-.03 2.81-1.55 3.86-3.09 1.22-1.77 1.72-3.49 1.75-3.58-.04-.01-3.38-1.29-3.42-5.08z"/>
               <path d="M13.33 3.56C14.19 2.52 14.77 1.1 14.6-.35c-1.24.05-2.74.83-3.63 1.87-.8.92-1.5 2.39-1.31 3.8 1.38.11 2.79-.7 3.67-1.76z"/>
             </svg>
             <span><small>Download on the</small>App Store</span>
           </a>
-          <a href="#" class="btn btn--store btn--store-light btn--google" aria-label="Get it on Google Play">
+          <a href="https://play.google.com/store/apps/details?id=com.callmykin" class="btn btn--store btn--store-light btn--google" aria-label="Get it on Google Play">
             <svg width="18" height="20" viewBox="0 0 20 22" aria-hidden="true">
               <path d="M1.22.42C.86.8.64 1.39.64 2.14v17.72c0 .75.22 1.34.58 1.72l.09.08 9.93-9.93v-.23L1.31.34l-.09.08z" fill="#4FC3F7"/>
               <path d="M14.56 14.06l-3.32-3.32v-.24l3.32-3.32.07.04 3.93 2.23c1.12.64 1.12 1.68 0 2.32l-3.93 2.23-.07.06z" fill="#FFCA28"/>
