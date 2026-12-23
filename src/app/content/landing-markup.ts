@@ -481,7 +481,7 @@ export const landingMarkup = String.raw`
             <span><small>Get it on</small>Google Play</span>
           </a>
         </div>
-        <p class="cta-download__note">🎉 Join thousands of families who finally know what to call each other</p>
+        <p class="cta-download__note">🎉 Be the one at the reunion dinner who actually knows what to call everyone.</p>
       </div>
     </section>
 
